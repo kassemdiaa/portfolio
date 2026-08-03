@@ -1,0 +1,23 @@
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="section-title">Skills & <span>Expertise</span></h2>
+
+    <div class="skills-categories">
+      <!-- Loop through categories -->
+      @for (category of skillCategories; track category.title) {
+        <div class="skills-category">
+          <h3>{{ category.title }}</h3>
+          
+          <!-- Loop through skills in this category -->
+          @for (skill of category.skills; track skill.name) {
+            <div class="skill-card glass-card">
+              <div class="skill-info">
+                <span class="skill-name">{{ skill.name }}</span>
+              </div>
+            </div>
+          }
+        </div>
+      }
+    </div>
+  </div>
+</section>

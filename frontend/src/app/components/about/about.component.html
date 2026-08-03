@@ -1,0 +1,34 @@
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title">About <span>Me</span></h2>
+    
+    <div class="about-grid">
+      <!-- Bio Description -->
+      <div class="about-text">
+        <h3>I craft cross-platform mobile apps and high-performance web solutions.</h3>
+        
+        <p>
+          I am a passionate Software Engineer specializing in both <span class="highlight">Mobile and Web development</span>. I design and build modern, scalable, and responsive products, leveraging frameworks like <span class="highlight">Angular & Node.js</span> for premium web apps and <span class="highlight">Flutter & Dart</span> for native cross-platform mobile experiences.
+        </p>
+        
+        <p>
+          My engineering philosophy centers on robust architecture, clean code patterns, and seamless UX. I enjoy building solid integrations with serverless platforms like Firebase and relational/NoSQL databases to back beautiful frontend designs.
+        </p>
+
+        <p>
+          Constantly researching state-of-the-art mobile and web standards, I strive to write maintainable code that performs beautifully. Let's collaborate to build something remarkable!
+        </p>
+      </div>
+
+      <!-- Metrics Grid -->
+      <div class="metrics-grid">
+        @for (metric of metrics(); track metric.label) {
+          <div class="metric-card glass-card">
+            <span class="metric-number">{{ metric.value }}</span>
+            <span class="metric-label">{{ metric.label }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>
